@@ -1,0 +1,5 @@
+name: admin_toolbar_tools
+type: module
+description: Dummy module to replace admin_toolbar_tools.
+package: Useless Machines
+core_version_requirement: ^11 || ^12

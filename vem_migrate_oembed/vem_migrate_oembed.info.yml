@@ -1,0 +1,5 @@
+name: vem_migrate_oembed
+type: module
+description: Dummy module to replace vem_migrate_oembed.
+package: Useless Machines
+core_version_requirement: ^11 || ^12

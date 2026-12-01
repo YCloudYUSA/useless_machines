@@ -1,0 +1,5 @@
+name: jquery_ui_menu
+type: module
+description: Dummy module to replace jquery_ui_menu.
+package: Useless Machines
+core_version_requirement: ^11 || ^12

@@ -1,0 +1,5 @@
+name: video_embed_media
+type: module
+description: Dummy module to replace video_embed_media.
+package: Useless Machines
+core_version_requirement: ^11 || ^12
