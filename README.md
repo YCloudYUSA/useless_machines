@@ -23,7 +23,7 @@ name: toolbar
 type: module
 description: Dummy module to replace toolbar.
 package: Useless Machines
-core_version_requirement: ^11 || ^12
+core_version_requirement: ^12
 ```
 
 ```php
@@ -40,8 +40,9 @@ Current stubs: `toolbar`, `admin_toolbar`, `admin_toolbar_tools`, `openy_gxp`, `
 ## Add a stub
 
 1. Create the directory and the two files above, with the module's machine name everywhere (the post update function is `<module>_post_update_<name>`).
-2. If the module also exists as a Composer package, add `"drupal/<package>": "*"` to `conflict` in `composer.json` in the same commit. Composer then refuses a project that has both the stub and the real module. A submodule needs no entry of its own: its package is already listed.
-3. Release a new major or minor version.
+2. A stub never admits a core where the real module still exists. `toolbar` is a core module on Drupal 11, `openy_prgf_group_schedules` and `openy_tour` are shipped by released versions of their packages that run on 11, so those stubs say `core_version_requirement: ^12`; a stub of a module that Drupal 11 already removed may say `^11 || ^12`.
+3. If the module also exists as a Composer package, add `"drupal/<package>": "*"` to `conflict` in `composer.json` in the same commit. Composer then refuses a project that has both the stub and the real module. A submodule needs no entry of its own: its package is already listed.
+4. Release a new major or minor version.
 
 A module that owns data (a content entity type, fields) needs an update function that removes that data before the uninstall; see `groupex_form_cache` in the 2.x releases for an example.
 
