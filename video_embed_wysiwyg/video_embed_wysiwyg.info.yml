@@ -1,0 +1,5 @@
+name: video_embed_wysiwyg
+type: module
+description: Dummy module to replace video_embed_wysiwyg.
+package: Useless Machines
+core_version_requirement: ^11 || ^12

@@ -1,0 +1,5 @@
+name: jquery_ui_touch_punch
+type: module
+description: Dummy module to replace jquery_ui_touch_punch.
+package: Useless Machines
+core_version_requirement: ^11 || ^12

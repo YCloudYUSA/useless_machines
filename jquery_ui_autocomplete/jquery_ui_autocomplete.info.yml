@@ -1,0 +1,5 @@
+name: jquery_ui_autocomplete
+type: module
+description: Dummy module to replace jquery_ui_autocomplete.
+package: Useless Machines
+core_version_requirement: ^11 || ^12

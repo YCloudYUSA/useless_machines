@@ -1,0 +1,5 @@
+name: blazy_layout
+type: module
+description: Dummy module to replace blazy_layout.
+package: Useless Machines
+core_version_requirement: ^11 || ^12

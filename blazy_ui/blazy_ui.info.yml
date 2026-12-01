@@ -1,0 +1,5 @@
+name: blazy_ui
+type: module
+description: Dummy module to replace blazy_ui.
+package: Useless Machines
+core_version_requirement: ^11 || ^12

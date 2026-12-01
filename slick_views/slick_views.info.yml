@@ -1,0 +1,5 @@
+name: slick_views
+type: module
+description: Dummy module to replace slick_views.
+package: Useless Machines
+core_version_requirement: ^11 || ^12

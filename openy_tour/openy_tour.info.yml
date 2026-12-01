@@ -1,0 +1,5 @@
+name: openy_tour
+type: module
+description: Dummy module to replace openy_tour.
+package: Useless Machines
+core_version_requirement: ^11 || ^12
