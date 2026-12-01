@@ -3,16 +3,20 @@
     "description": "Modules that turn themselves off.",
     "type": "drupal-module",
     "require": {
-        "drupal/core": "^11"
+        "drupal/core": "^11 || ^12"
     },
     "conflict": {
-        "drupal/geysir": "*",
+        "drupal/admin_toolbar": "*",
+        "drupal/blazy": "*",
         "drupal/groupexpro": "*",
+        "drupal/jquery_ui_autocomplete": "*",
+        "drupal/jquery_ui_menu": "*",
+        "drupal/jquery_ui_touch_punch": "*",
         "drupal/openy_gxp": "*",
-        "drupal/openy_inline_editing": "*",
-        "drupal/openy_pef_gxp_sync": "*",
-        "drupal/quickedit": "*",
-        "drupal/rdf": "*"
+        "drupal/slick": "*",
+        "drupal/slick_views": "*",
+        "drupal/toolbar": "*",
+        "drupal/video_embed_field": "*"
     },
     "replace": {
         "ymcatwincities/media_entity_document": "*"
