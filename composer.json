@@ -15,6 +15,7 @@
         "drupal/openy_gxp": "*",
         "drupal/slick": "*",
         "drupal/slick_views": "*",
+        "drupal/toolbar": "*",
         "drupal/video_embed_field": "*"
     },
     "replace": {
