@@ -1,0 +1,5 @@
+name: jquery_ui_tabs
+type: module
+description: Dummy module to replace jquery_ui_tabs.
+package: Useless Machines
+core_version_requirement: ^12

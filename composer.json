@@ -8,9 +8,12 @@
     "conflict": {
         "drupal/admin_toolbar": "*",
         "drupal/blazy": "*",
+        "drupal/config_update": "*",
         "drupal/groupexpro": "*",
         "drupal/jquery_ui_autocomplete": "*",
         "drupal/jquery_ui_menu": "*",
+        "drupal/jquery_ui_tabs": "*",
+        "drupal/jquery_ui_tooltip": "*",
         "drupal/jquery_ui_touch_punch": "*",
         "drupal/openy_gxp": "*",
         "drupal/slick": "*",
