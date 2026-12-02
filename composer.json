@@ -8,7 +8,6 @@
     "conflict": {
         "drupal/admin_toolbar": "*",
         "drupal/blazy": "*",
-        "drupal/config_update": "*",
         "drupal/groupexpro": "*",
         "drupal/jquery_ui_autocomplete": "*",
         "drupal/jquery_ui_menu": "*",

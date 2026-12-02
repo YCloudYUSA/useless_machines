@@ -35,7 +35,7 @@ function toolbar_post_update_uninstall() {
 }
 ```
 
-Current stubs: `toolbar`, `admin_toolbar`, `admin_toolbar_tools`, `openy_gxp`, `openy_group_schedules`, `openy_prgf_group_schedules`, `jquery_ui_autocomplete`, `jquery_ui_menu`, `blazy`, `blazy_ui`, `blazy_layout`, `slick`, `slick_ui`, `slick_views`, `video_embed_field`, `video_embed_media`, `video_embed_wysiwyg`, `vem_migrate_oembed`, `openy_tour`, `jquery_ui_touch_punch`, `config_update`, `jquery_ui_tabs`, `jquery_ui_tooltip`.
+Current stubs: `toolbar`, `admin_toolbar`, `admin_toolbar_tools`, `openy_gxp`, `openy_group_schedules`, `openy_prgf_group_schedules`, `jquery_ui_autocomplete`, `jquery_ui_menu`, `blazy`, `blazy_ui`, `blazy_layout`, `slick`, `slick_ui`, `slick_views`, `video_embed_field`, `video_embed_media`, `video_embed_wysiwyg`, `vem_migrate_oembed`, `openy_tour`, `jquery_ui_touch_punch`, `jquery_ui_tabs`, `jquery_ui_tooltip`.
 
 ## Add a stub
 
