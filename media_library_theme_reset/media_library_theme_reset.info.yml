@@ -1,5 +1,5 @@
 name: 'Media Library Theme Reset'
 type: module
 description: 'Display the Media Library with an administrative theme'
-core_version_requirement: ^8 || ^9 || ^10
+core_version_requirement: ^10 || ^11 || ^12
 package: 'Custom'
