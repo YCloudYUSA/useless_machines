@@ -1,0 +1,6 @@
+name: seven
+type: theme
+description: Dummy theme to replace seven.
+package: Useless Machines
+core_version_requirement: ^12
+base theme: claro

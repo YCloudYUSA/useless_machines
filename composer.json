@@ -15,6 +15,7 @@
         "drupal/jquery_ui_tooltip": "*",
         "drupal/jquery_ui_touch_punch": "*",
         "drupal/openy_gxp": "*",
+        "drupal/seven": "*",
         "drupal/slick": "*",
         "drupal/slick_views": "*",
         "drupal/toolbar": "*",
