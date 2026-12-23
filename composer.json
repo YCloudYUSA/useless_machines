@@ -9,6 +9,7 @@
         "drupal/admin_toolbar": "*",
         "drupal/blazy": "*",
         "drupal/groupexpro": "*",
+        "drupal/history": "*",
         "drupal/jquery_ui_autocomplete": "*",
         "drupal/jquery_ui_menu": "*",
         "drupal/jquery_ui_tabs": "*",

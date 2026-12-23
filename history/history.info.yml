@@ -1,0 +1,5 @@
+name: history
+type: module
+description: Dummy module to replace history.
+package: Useless Machines
+core_version_requirement: ^12
